@@ -1,5 +1,5 @@
-:HL["/risk-observatory/_next/static/chunks/0j6cbv25gfy9k.css","style"]
+:HL["/risk-observatory/_next/static/chunks/0264pgppim4te.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(entry)","h":112,"c":"$Q2"}]]
-0:{"b":"cdKBAIb91Wsu3p0v3-a6i","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"brdMmbg6WvCMYcpFFmhAQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
