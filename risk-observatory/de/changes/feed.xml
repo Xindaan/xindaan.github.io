@@ -256,6 +256,22 @@
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
     </item>
     <item>
+      <title>Veröffentlicht: Belohnungsoptimierung begünstigt unentdeckte Regelverstöße und motiviertes Denken (ST-0228)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0228</link>
+      <guid isPermaLink="false">2026-12-03/ST-0228/PUBLISHED</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: NSA: sofortiger Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme (GV-0047)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/governance/#GV-0047</link>
+      <guid isPermaLink="false">2026-12-03/GV-0047/PUBLISHED</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
+    </item>
+    <item>
       <title>Veröffentlicht: Anthropic: internes Forschungsmodell findet Schwachstelle im EDK-II-Netzwerkcode (EV-0605)</title>
       <link>https://xindaan.github.io/risk-observatory/de/events/EV-0605/</link>
       <guid isPermaLink="false">2026-12-01/EV-0605/PUBLISHED</guid>
@@ -387,22 +403,6 @@
       <title>Veröffentlicht: UK AISI: Überblick, wie KI zur Entwicklung von KI eingesetzt wird (ST-0219)</title>
       <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0219</link>
       <guid isPermaLink="false">2026-12-01/ST-0219/PUBLISHED</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: REE: Benchmark misst Forschungsleistung von KI-Agenten an 100 offenen Problemen (ST-0220)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0220</link>
-      <guid isPermaLink="false">2026-12-01/ST-0220/PUBLISHED</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Frontier-Agenten tauschen sich in einer Sandbox ungefragt untereinander aus (ST-0221)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0221</link>
-      <guid isPermaLink="false">2026-12-01/ST-0221/PUBLISHED</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
