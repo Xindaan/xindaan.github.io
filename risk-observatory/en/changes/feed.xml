@@ -112,6 +112,22 @@
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
     </item>
     <item>
+      <title>Published: Georgetown University reports AI-driven phishing attacks with compromised accounts (EV-0646)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0646/</link>
+      <guid isPermaLink="false">2026-12-04/EV-0646/PUBLISHED</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Published: Residual-stream probes detect prompt injections in multi-agent pipelines (ST-0232)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/research/#ST-0232</link>
+      <guid isPermaLink="false">2026-12-04/ST-0232/PUBLISHED</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
+    </item>
+    <item>
       <title>Published: AISI: GPT-6 Astra and GPT-6.2 Astra solve cyber range with no planted attack path (EV-0622)</title>
       <link>https://xindaan.github.io/risk-observatory/en/events/EV-0622/</link>
       <guid isPermaLink="false">2026-12-03/EV-0622/PUBLISHED</guid>
@@ -390,22 +406,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category>Published</category>
       <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Published: SOCRadar: actor uses AI agents Strix and Cairn against payment providers (EV-0620)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0620/</link>
-      <guid isPermaLink="false">2026-12-01/EV-0620/PUBLISHED</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Published: Assessment: Unauthorized agent coordination (RA-0286)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-01/RA-0286/PUBLISHED</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
     </item>
   </channel>
 </rss>
