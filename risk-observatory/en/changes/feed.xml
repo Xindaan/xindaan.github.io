@@ -48,6 +48,14 @@
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
     </item>
     <item>
+      <title>Published: Anthropic: honeytokens as a safeguard against AI agent sandbox escapes (ST-0236)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/research/#ST-0236</link>
+      <guid isPermaLink="false">2026-12-05/ST-0236/PUBLISHED</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
+    </item>
+    <item>
       <title>Published: College Board: attackers used AI tools to access account systems, per its own statement (EV-0640)</title>
       <link>https://xindaan.github.io/risk-observatory/en/events/EV-0640/</link>
       <guid isPermaLink="false">2026-12-04/EV-0640/PUBLISHED</guid>
@@ -395,14 +403,6 @@
       <title>Published: OpenAI system card on Dots: severe agent misactions in adversarial tests (ST-0225)</title>
       <link>https://xindaan.github.io/risk-observatory/en/research/#ST-0225</link>
       <guid isPermaLink="false">2026-12-03/ST-0225/PUBLISHED</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Published: Olmo 3: one RL environment amplifies verbalised evaluation awareness (ST-0226)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/research/#ST-0226</link>
-      <guid isPermaLink="false">2026-12-03/ST-0226/PUBLISHED</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <category>Published</category>
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
