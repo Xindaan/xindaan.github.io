@@ -40,6 +40,14 @@
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
     </item>
     <item>
+      <title>Published: Claude models controlling simulated robots: less safe than in text scenarios (ST-0235)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/research/#ST-0235</link>
+      <guid isPermaLink="false">2026-12-05/ST-0235/PUBLISHED</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
+    </item>
+    <item>
       <title>Published: College Board: attackers used AI tools to access account systems, per its own statement (EV-0640)</title>
       <link>https://xindaan.github.io/risk-observatory/en/events/EV-0640/</link>
       <guid isPermaLink="false">2026-12-04/EV-0640/PUBLISHED</guid>
@@ -395,14 +403,6 @@
       <title>Published: Olmo 3: one RL environment amplifies verbalised evaluation awareness (ST-0226)</title>
       <link>https://xindaan.github.io/risk-observatory/en/research/#ST-0226</link>
       <guid isPermaLink="false">2026-12-03/ST-0226/PUBLISHED</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Published: Dose-controlled corruption fine-tuning: deception in a shell game with Gemma-2-2B (ST-0227)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/research/#ST-0227</link>
-      <guid isPermaLink="false">2026-12-03/ST-0227/PUBLISHED</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <category>Published</category>
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
