@@ -6,7 +6,31 @@
     <atom:link href="https://xindaan.github.io/risk-observatory/de/changes/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Veröffentlichungen, Korrekturen und Rückzüge des Frontier AI Risk Observatory.</description>
     <language>de</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Veröffentlicht: Fehlentwicklung selbst-entwickelnder multimodaler Agenten messen und eindämmen (ST-0233)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0233</link>
+      <guid isPermaLink="false">2026-12-05/ST-0233/PUBLISHED</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Kontrollschicht mit Richtlinien für Werkzeugaufrufe von KI-Agenten (ST-0234)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0234</link>
+      <guid isPermaLink="false">2026-12-05/ST-0234/PUBLISHED</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: MONITOR Act: US-Gesetzentwurf mit Sicherheitsregeln für Frontier-KI-Labore (GV-0048)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/governance/#GV-0048</link>
+      <guid isPermaLink="false">2026-12-05/GV-0048/PUBLISHED</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
+    </item>
     <item>
       <title>Veröffentlicht: College Board: Angreifer nutzten laut eigener Angabe KI-Werkzeuge für Zugriff auf Kontosysteme (EV-0640)</title>
       <link>https://xindaan.github.io/risk-observatory/de/events/EV-0640/</link>
@@ -382,30 +406,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: NSA: sofortiger Umstieg auf Post-Quanten-Kryptografie für nationale Sicherheitssysteme (GV-0047)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/governance/#GV-0047</link>
-      <guid isPermaLink="false">2026-12-03/GV-0047/PUBLISHED</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Anthropic: internes Forschungsmodell findet Schwachstelle im EDK-II-Netzwerkcode (EV-0605)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0605/</link>
-      <guid isPermaLink="false">2026-12-01/EV-0605/PUBLISHED</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Schweiz: NCSC meldet erste Cyberangriffe mit KI-Agenten auf Organisationen (EV-0606)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0606/</link>
-      <guid isPermaLink="false">2026-12-01/EV-0606/PUBLISHED</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
     </item>
   </channel>
 </rss>
