@@ -184,6 +184,14 @@
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
     </item>
     <item>
+      <title>Veröffentlicht: Perplexity: autonomer KI-Agent sondiert Infrastruktur nach Cloud-Zugangsdaten (EV-0651)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0651/</link>
+      <guid isPermaLink="false">2026-12-08/EV-0651/PUBLISHED</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
       <title>Veröffentlicht: DoorDash: unbefugte Akteure greifen mit KI-Werkzeugen Nutzerdaten ab (EV-0658)</title>
       <link>https://xindaan.github.io/risk-observatory/de/events/EV-0658/</link>
       <guid isPermaLink="false">2026-12-07/EV-0658/PUBLISHED</guid>
@@ -395,14 +403,6 @@
       <title>Veröffentlicht: Bewertung: Unautorisierte Tool-Nutzung (RA-0330)</title>
       <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
       <guid isPermaLink="false">2026-12-06/RA-0330/PUBLISHED</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: MCP-Gateways lassen Werkzeugaufrufe über die erteilte Berechtigung hinaus zu (ST-0237)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0237</link>
-      <guid isPermaLink="false">2026-12-06/ST-0237/PUBLISHED</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
