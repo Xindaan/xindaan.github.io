@@ -160,6 +160,14 @@
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
     </item>
     <item>
+      <title>Veröffentlicht: Sabotage durch Weglassen: KI-Analysten in einer Lagebild-Pipeline (ST-0256)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0256</link>
+      <guid isPermaLink="false">2026-12-09/ST-0256/PUBLISHED</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
+    </item>
+    <item>
       <title>Veröffentlicht: LLM-gestützte Angriffsserie gegen das SSO-System Apereo CAS (laut CrowdStrike) (EV-0665)</title>
       <link>https://xindaan.github.io/risk-observatory/de/events/EV-0665/</link>
       <guid isPermaLink="false">2026-12-08/EV-0665/PUBLISHED</guid>
@@ -395,14 +403,6 @@
       <title>Veröffentlicht: Bewertung: Sandbox-Escapes &amp; Capability-Control (RA-0336)</title>
       <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
       <guid isPermaLink="false">2026-12-07/RA-0336/PUBLISHED</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Selbstmodifikation &amp; Replikation (RA-0337)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-07/RA-0337/PUBLISHED</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
