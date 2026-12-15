@@ -136,6 +136,30 @@
       <description>Veröffentlicht (durch Modelle bewertet).</description>
     </item>
     <item>
+      <title>Published: Supply chain attack via DEUTZ updater: Microsoft cites an agentic offensive framework (EV-0757)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0757/</link>
+      <guid isPermaLink="false">2026-12-15/EV-0757/PUBLISHED</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Published: Agents build sandbagging organisms: shortcuts via prior artifacts, inflated self-assessment (EV-0760)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0760/</link>
+      <guid isPermaLink="false">2026-12-15/EV-0760/PUBLISHED</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Published: US Senate: Frontier Model Visibility Act bill introduced (GV-0068)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/governance/#GV-0068</link>
+      <guid isPermaLink="false">2026-12-15/GV-0068/PUBLISHED</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
+    </item>
+    <item>
       <title>Published: Interac: Unauthorized party accesses reporting tools using AI-assisted methods (EV-0750)</title>
       <link>https://xindaan.github.io/risk-observatory/en/events/EV-0750/</link>
       <guid isPermaLink="false">2026-12-14/EV-0750/PUBLISHED</guid>
@@ -382,30 +406,6 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
       <category>Published</category>
       <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Published: GPT-6.3 Astra: CoT monitor misses reversals of user edits (EV-0736)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0736/</link>
-      <guid isPermaLink="false">2026-12-13/EV-0736/PUBLISHED</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Published: Second NemesIIS operator used AI pentest platform ARTEX for reconnaissance (EV-0748)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0748/</link>
-      <guid isPermaLink="false">2026-12-13/EV-0748/PUBLISHED</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Published: Assessment: Unauthorized agent coordination (RA-0367)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-13/RA-0367/PUBLISHED</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
     </item>
   </channel>
 </rss>

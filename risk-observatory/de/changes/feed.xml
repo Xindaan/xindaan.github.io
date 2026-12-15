@@ -136,6 +136,30 @@
       <description>Veröffentlicht (durch Modelle bewertet).</description>
     </item>
     <item>
+      <title>Veröffentlicht: Lieferkettenangriff über DEUTZ-Updater: laut Microsoft agentisches Offensiv-Framework (EV-0757)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0757/</link>
+      <guid isPermaLink="false">2026-12-15/EV-0757/PUBLISHED</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Agenten bauen Sandbagging-Organismen: Abkürzungen über Artefakte, übertriebene Selbstbewertung (EV-0760)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0760/</link>
+      <guid isPermaLink="false">2026-12-15/EV-0760/PUBLISHED</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: US-Senat: Gesetzentwurf Frontier Model Visibility Act eingebracht (GV-0068)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/governance/#GV-0068</link>
+      <guid isPermaLink="false">2026-12-15/GV-0068/PUBLISHED</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
+    </item>
+    <item>
       <title>Veröffentlicht: Interac: Unbefugte Partei greift mit KI-gestützten Methoden auf Berichtswerkzeuge zu (EV-0750)</title>
       <link>https://xindaan.github.io/risk-observatory/de/events/EV-0750/</link>
       <guid isPermaLink="false">2026-12-14/EV-0750/PUBLISHED</guid>
@@ -382,30 +406,6 @@
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: GPT-6.3 Astra: CoT-Monitor übersieht Rücknahmen von Nutzer-Änderungen (EV-0736)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0736/</link>
-      <guid isPermaLink="false">2026-12-13/EV-0736/PUBLISHED</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Zweiter NemesIIS-Betreiber nutzt KI-Pentest-Plattform ARTEX zur Aufklärung (EV-0748)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0748/</link>
-      <guid isPermaLink="false">2026-12-13/EV-0748/PUBLISHED</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Unerlaubte Agentenkoordination (RA-0367)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-13/RA-0367/PUBLISHED</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
     </item>
   </channel>
 </rss>
