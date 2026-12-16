@@ -240,6 +240,14 @@
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
+      <title>Published: Indirect prompt-injection campaign targeting AI coding agents across 531 websites (EV-0788)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0788/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0788/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
       <title>Published: OpenAI system card: red teaming of Skydive found 31 findings, similar to Codex (EV-0758)</title>
       <link>https://xindaan.github.io/risk-observatory/en/events/EV-0758/</link>
       <guid isPermaLink="false">2026-12-15/EV-0758/PUBLISHED</guid>
@@ -395,14 +403,6 @@
       <title>Published: Interac: Unauthorized party accesses reporting tools using AI-assisted methods (EV-0750)</title>
       <link>https://xindaan.github.io/risk-observatory/en/events/EV-0750/</link>
       <guid isPermaLink="false">2026-12-14/EV-0750/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Published: Rogue swarm test: defender agents cut attacker control in a cyber range from 45% to 4% (EV-0752)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0752/</link>
-      <guid isPermaLink="false">2026-12-14/EV-0752/PUBLISHED</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <category>Published</category>
       <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
