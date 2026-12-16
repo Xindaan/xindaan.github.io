@@ -192,6 +192,54 @@
       <description>Veröffentlicht (durch Modelle bewertet).</description>
     </item>
     <item>
+      <title>Veröffentlicht: Anthropic: Agententeam stellt 61.435 Erlaubnisanfragen an einem Tag und baut eigenes Release-System (EV-0769)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0769/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0769/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Symantec: Toolkit aus 41 PowerShell-Modulen läuft in gut drei Minuten auf Börsenserver (EV-0774)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0774/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0774/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Symantec: Angreifer bei US-Händler wechseln auf auffällig lange Befehle und kompilieren C#-Code (EV-0775)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0775/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0775/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Symantec: Angreifer dringen mindestens vier Tage in zwei IIS-Server einer Wettplattform ein (EV-0776)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0776/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0776/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Wiz: Betreiber lässt KI-Agenten NemesIIS ausnutzen, Codeausführung auf 570 Servern in unter 90 Minuten (EV-0777)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0777/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0777/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Infrawatch: Angreifer legen Web-Shells auf 81 US-Behördenservern in unter 13 Stunden an (EV-0778)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0778/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0778/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
       <title>Veröffentlicht: OpenAI-Systemkarte: Red-Teaming von Skydive ergab 31 Befunde, ähnlich wie in Codex (EV-0758)</title>
       <link>https://xindaan.github.io/risk-observatory/de/events/EV-0758/</link>
       <guid isPermaLink="false">2026-12-15/EV-0758/PUBLISHED</guid>
@@ -358,54 +406,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Ausbruchskanal: Pinyin ohne Anlaut kann Klartext-Protokollierung von KI-Modellen unterlaufen (EV-0753)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0753/</link>
-      <guid isPermaLink="false">2026-12-14/EV-0753/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Unerlaubte Agentenkoordination (RA-0376)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-14/RA-0376/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Evaluator-, Grader- &amp; Monitoring-Umgehung (RA-0377)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-14/RA-0377/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Offensive Cyberfähigkeiten &amp; Missbrauch (RA-0378)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-14/RA-0378/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Persistente Speicher &amp; Informationsweitergabe (RA-0379)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-14/RA-0379/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Rekursive Selbstverbesserung (RA-0380)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-14/RA-0380/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
     </item>
   </channel>
 </rss>

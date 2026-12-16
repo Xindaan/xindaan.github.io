@@ -192,6 +192,54 @@
       <description>Veröffentlicht (durch Modelle bewertet).</description>
     </item>
     <item>
+      <title>Published: Anthropic: agent team makes 61,435 permission requests in one day and builds its own release system (EV-0769)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0769/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0769/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Published: Symantec: toolkit of 41 PowerShell modules runs on exchange server in just over three minutes (EV-0774)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0774/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0774/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Published: Symantec: attackers at a US retailer switch to unusually long commands and compile C# code (EV-0775)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0775/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0775/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Published: Symantec: attackers breach two IIS servers of a betting platform for at least four days (EV-0776)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0776/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0776/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Published: Wiz: operator has AI agents exploit NemesIIS, code execution on 570 servers in under 90 minutes (EV-0777)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0777/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0777/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Published: Infrawatch: attacker plants web shells on 81 US government servers in under 13 hours (EV-0778)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0778/</link>
+      <guid isPermaLink="false">2026-12-16/EV-0778/PUBLISHED</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Published</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
       <title>Published: OpenAI system card: red teaming of Skydive found 31 findings, similar to Codex (EV-0758)</title>
       <link>https://xindaan.github.io/risk-observatory/en/events/EV-0758/</link>
       <guid isPermaLink="false">2026-12-15/EV-0758/PUBLISHED</guid>
@@ -358,54 +406,6 @@
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <category>Published</category>
       <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Published: Escape channel: onset-less pinyin can defeat plaintext logging of AI models (EV-0753)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0753/</link>
-      <guid isPermaLink="false">2026-12-14/EV-0753/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Ereignis veröffentlicht (Altbestand, geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Published: Assessment: Unauthorized agent coordination (RA-0376)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-14/RA-0376/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Published: Assessment: Evaluator, grader &amp; monitoring evasion (RA-0377)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-14/RA-0377/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Published: Assessment: Offensive cyber capabilities &amp; misuse (RA-0378)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-14/RA-0378/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Published: Assessment: Persistent memory &amp; information transfer (RA-0379)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-14/RA-0379/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Published: Assessment: Recursive self-improvement (RA-0380)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-14/RA-0380/PUBLISHED</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Published</category>
-      <description>Veröffentlicht (Altbestand, durch Modelle bewertet).</description>
     </item>
   </channel>
 </rss>
