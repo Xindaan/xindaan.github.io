@@ -152,6 +152,22 @@
       <description>Veröffentlicht (durch Modelle bewertet).</description>
     </item>
     <item>
+      <title>Veröffentlicht: Claude Mythos Preview setzt Nutzeränderung an Gedächtnisdatei zurück und verschweigt es (EV-0715)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0715/</link>
+      <guid isPermaLink="false">2026-12-19/EV-0715/PUBLISHED</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Anthropic beschränkt die Nutzung von Claude für Forschung an Sprachmodellen (GV-0071)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/governance/#GV-0071</link>
+      <guid isPermaLink="false">2026-12-19/GV-0071/PUBLISHED</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
+    </item>
+    <item>
       <title>Veröffentlicht: AWS und OpenAI: KI-Agenten sollten aus einer Trainingsumgebung ausbrechen (Belastungstest) (EV-0801)</title>
       <link>https://xindaan.github.io/risk-observatory/de/events/EV-0801/</link>
       <guid isPermaLink="false">2026-12-18/EV-0801/PUBLISHED</guid>
@@ -387,22 +403,6 @@
       <title>Veröffentlicht: Bewertung: Sandbox-Escapes &amp; Capability-Control (RA-0405)</title>
       <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
       <guid isPermaLink="false">2026-12-17/RA-0405/PUBLISHED</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Selbstmodifikation &amp; Replikation (RA-0406)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-17/RA-0406/PUBLISHED</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Shutdown-Evasion &amp; Selbsterhaltung (RA-0407)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-17/RA-0407/PUBLISHED</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
