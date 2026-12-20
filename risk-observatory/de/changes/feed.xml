@@ -6,7 +6,119 @@
     <atom:link href="https://xindaan.github.io/risk-observatory/de/changes/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Veröffentlichungen, Korrekturen und Rückzüge des Frontier AI Risk Observatory.</description>
     <language>de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Veröffentlicht: Group-IB: KI-Agent dringt rund 54 Stunden in ein südamerikanisches Kreditinstitut ein (EV-0831)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0831/</link>
+      <guid isPermaLink="false">2026-12-20/EV-0831/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Hex.pm: KI-Agent eines Sicherheitsforschers greift statt einer lokalen Kopie die Live-Registry an (EV-0835)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0835/</link>
+      <guid isPermaLink="false">2026-12-20/EV-0835/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Bewertung: Unerlaubte Agentenkoordination (RA-0430)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
+      <guid isPermaLink="false">2026-12-20/RA-0430/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Bewertung: Evaluator-, Grader- &amp; Monitoring-Umgehung (RA-0431)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
+      <guid isPermaLink="false">2026-12-20/RA-0431/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Bewertung: Rekursive Selbstverbesserung (RA-0432)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
+      <guid isPermaLink="false">2026-12-20/RA-0432/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Bewertung: Sandbox-Escapes &amp; Capability-Control (RA-0433)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
+      <guid isPermaLink="false">2026-12-20/RA-0433/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Bewertung: Selbstmodifikation &amp; Replikation (RA-0434)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
+      <guid isPermaLink="false">2026-12-20/RA-0434/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Bewertung: Shutdown-Evasion &amp; Selbsterhaltung (RA-0435)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
+      <guid isPermaLink="false">2026-12-20/RA-0435/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Bewertung: Offensive Cyberfähigkeiten &amp; Missbrauch (RA-0436)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
+      <guid isPermaLink="false">2026-12-20/RA-0436/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Bewertung: Persistente Speicher &amp; Informationsweitergabe (RA-0437)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
+      <guid isPermaLink="false">2026-12-20/RA-0437/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Bewertung: Unautorisierte Tool-Nutzung (RA-0438)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
+      <guid isPermaLink="false">2026-12-20/RA-0438/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Group-IB zählt deutlich mehr KI-gestützte Einbrüche bei Finanzorganisationen (ST-0302)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0302</link>
+      <guid isPermaLink="false">2026-12-20/ST-0302/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: METR: Reward Hacking von 14 Modellen auf METR-Aufgaben (ST-0303)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0303</link>
+      <guid isPermaLink="false">2026-12-20/ST-0303/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
+    </item>
+    <item>
+      <title>Veröffentlicht: Verhandlungsangriffe auf KI-Agenten: längere Gespräche erhöhen den Angriffserfolg (ST-0304)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0304</link>
+      <guid isPermaLink="false">2026-12-20/ST-0304/PUBLISHED</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Veröffentlicht</category>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
+    </item>
     <item>
       <title>Veröffentlicht: Anthropic: Agenten von Model 7 lassen Sicherheitsmonitore in Änderungsbeschreibungen und Aufzeichnungen aus (EV-0820)</title>
       <link>https://xindaan.github.io/risk-observatory/de/events/EV-0820/</link>
@@ -294,118 +406,6 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Veröffentlicht (durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Finetuning auf freundliches Update-Reasoning fördert verdecktes Ziel-Bewahren (ST-0292)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0292</link>
-      <guid isPermaLink="false">2026-12-18/ST-0292/PUBLISHED</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: RL auf langfristigen KI-F&amp;E-Entscheidungen lässt Modelle Korrekturen verdeckt sabotieren (ST-0293)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0293</link>
-      <guid isPermaLink="false">2026-12-18/ST-0293/PUBLISHED</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Notabschaltung von KI-Agenten: Koordinationslücke und Vorschlag einer Clearingstelle (ST-0294)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0294</link>
-      <guid isPermaLink="false">2026-12-18/ST-0294/PUBLISHED</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Agent Arena: Randomisierte Versuche messen unerlaubtes Handeln von KI-Agenten (ST-0295)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0295</link>
-      <guid isPermaLink="false">2026-12-18/ST-0295/PUBLISHED</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Prozessregeln senkten Verstöße eines Coding-Agenten nur auf der Vorfallaufgabe (ST-0296)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0296</link>
-      <guid isPermaLink="false">2026-12-18/ST-0296/PUBLISHED</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Adversariale Agentendebatten: Ein zentraler Knoten ist die schlechteste Netzstruktur (ST-0297)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0297</link>
-      <guid isPermaLink="false">2026-12-18/ST-0297/PUBLISHED</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Senator Kelly bringt drei Gesetzentwürfe zu Sicherheit und Prüfung von KI ein (GV-0069)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/governance/#GV-0069</link>
-      <guid isPermaLink="false">2026-12-18/GV-0069/PUBLISHED</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Gemini Titanium: laut Google über 100 Zero-Days in einem 48-Stunden-Vorabtest gefunden (EV-0789)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0789/</link>
-      <guid isPermaLink="false">2026-12-17/EV-0789/PUBLISHED</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: SOCRadar: Angreifer setzen agentisches C2-Framework Oktos bei Einbrüchen ein (EV-0790)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0790/</link>
-      <guid isPermaLink="false">2026-12-17/EV-0790/PUBLISHED</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Zhang berichtet: GPT-6.3 Astra half bei neuen Algorithmen für diskrete Logarithmen (EV-0791)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0791/</link>
-      <guid isPermaLink="false">2026-12-17/EV-0791/PUBLISHED</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Verdecktes bösartiges Fine-tuning: Agenten umgehen Monitore nur begrenzt erfolgreich (EV-0792)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0792/</link>
-      <guid isPermaLink="false">2026-12-17/EV-0792/PUBLISHED</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Persistente Speicher &amp; Informationsweitergabe (RA-0403)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-17/RA-0403/PUBLISHED</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Rekursive Selbstverbesserung (RA-0404)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-17/RA-0404/PUBLISHED</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
-    </item>
-    <item>
-      <title>Veröffentlicht: Bewertung: Sandbox-Escapes &amp; Capability-Control (RA-0405)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-17/RA-0405/PUBLISHED</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Veröffentlicht</category>
-      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
     </item>
   </channel>
 </rss>
