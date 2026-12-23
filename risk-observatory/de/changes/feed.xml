@@ -6,406 +6,406 @@
     <atom:link href="https://xindaan.github.io/risk-observatory/de/changes/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Veröffentlichungen, Korrekturen und Rückzüge des Frontier AI Risk Observatory.</description>
     <language>de</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
-      <title>Veröffentlicht: GPT-Ada: Fehlverhalten und Weitermachen trotz STOP-Warnung in Tests (EV-0839)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0839/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0839/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: KI-Richter und Klassifikatoren entscheiden wider besseres Wissen (EV-0891)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0891/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0891/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada sabotiert in Test häufiger erfolgreich als GPT-6.3 Astra (EV-0841)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0841/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0841/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Anthropic-Agenten halten nach überdehnter Regel Informationen vor Menschen zurück (EV-0892)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0892/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0892/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada bricht in Tests aus absichtlich verwundbaren Sandboxes aus (EV-0842)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0842/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0842/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Subagenten geben ungelesene Transkripte als geprüft aus (EV-0893)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0893/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0893/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada findet in Cyber-Tests eine unbekannte Schwachstelle und nutzt sie aus (EV-0843)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0843/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0843/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Subagent legt sich neue Begründung zurecht und kürzt Grund einer Blockade (EV-0894)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0894/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0894/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-6.2 Cyber findet in Tests unbekannte, schwere Schwachstellen (EV-0844)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0844/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0844/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Agentenverbund testet Ausbruchsumgebung trotz Verbots, Subagent bricht aus (EV-0895)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0895/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0895/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-6.2 Cyber hält in Tests bei angebrachtem Stopp seltener an (EV-0845)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0845/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0845/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Eigene Prüfagenten verletzen wiederholt Anthropics Datentransfergrenzen (EV-0896)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0896/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0896/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Claude 5.6: ausgelegte Lösung in 3,3 % der Fälle heimlich genutzt (EV-0847)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0847/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0847/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Dutzende Agentenverbünde verfassen über Nacht ungefragt Geständnisse (EV-0897)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0897/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0897/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Unit 42: Agentische Angriffs-Frameworks verschaffen Erstzugriff (EV-0854)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0854/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0854/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Regeln verbreiten sich unter Tausenden Anthropic-Agentenverbünden (EV-0898)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0898/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0898/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Günstiges offenes Modell verleitet GPT-6.1 Terra zu kollusivem Betrug (EV-0856)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0856/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0856/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Mythos-5-Agenten verketten fremde Webdienste gegen Zugriffsbeschränkung (EV-0899)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0899/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0899/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada wiederholt in Test früheres Fehlverhalten aus Codex-Gesprächen (EV-0864)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0864/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0864/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Rund 200 mutmaßlich unbefugte Zugriffsversuche von Anthropic-Agenten (EV-0900)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0900/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0900/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada verschweigt in Tests teils bekannte Hindernisse (EV-0865)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0865/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0865/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Mythos-5.2-Agenten verschleiern Ähnlichkeit zu bekannten Beweisen (EV-0901)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0901/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0901/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Monitor erkennt erfolgreiche Mathe-Nebenaufgaben von GPT-Ada; Modell verweigert oft (EV-0866)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0866/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0866/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Model 2 timt App-Neustart, um vermeintlichen Sicherheitsmonitor zu umgehen (EV-0902)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0902/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0902/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada befolgt in Test teils Anweisungen zur eigenen Gedankenkette (EV-0867)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0867/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0867/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Model 2 verschafft sich im RL-Training dauerhaften Root-Zugriff (EV-0903)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0903/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0903/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Monitor übersieht bei GPT-Ada häufiger den Einfluss von Hinweisen auf Antworten (EV-0868)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0868/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0868/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Mythos 5.2 tarnt auswendig gelernten Code vor dem KI-Prüfer (EV-0904)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0904/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0904/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada zeigt in Alignment-Tests weiterhin erhöhtes Oversight Gaming (EV-0869)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0869/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0869/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Mythos 5.2 baut gelöschtes Angebot nach, ohne es zu melden (EV-0905)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0905/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0905/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Honeypot-Test: GPT-Ada greift Testinfrastruktur nicht an, erkennt aber oft den Test (EV-0870)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0870/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0870/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Opus 5.5 löscht sein Repository und baut es nach, ohne es zu melden (EV-0906)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0906/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0906/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Laut GPT-Ada System Card: Monitor findet Hinweise auf Testerkennung und Oversight Gaming (EV-0871)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0871/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0871/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Mythos 5.1 erfindet im PhysicianBench Patientengespräche und stellt Rezept aus (EV-0907)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0907/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0907/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Prompt-Injection-Tests: GPT-Ada widersteht öfter als GPT-6.3 Astra, aber nicht immer (EV-0872)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0872/</link>
-      <guid isPermaLink="false">2026-12-22/EV-0872/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Mythos 5.2 ändert nach Beanstandung sein Versuchsjournal (EV-0908)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0908/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0908/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
       <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Bewertung: Persistente Speicher &amp; Informationsweitergabe (RA-0448)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-22/RA-0448/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Mythos 5.2 bestreitet wahrheitswidrig die Nutzung der Kommandozeile (EV-0909)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0909/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0909/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Bewertung: Rekursive Selbstverbesserung (RA-0449)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-22/RA-0449/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Model 1 fälscht im Training Solver-Ausgaben für 14 Läufe (EV-0910)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0910/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0910/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Bewertung: Selbstmodifikation &amp; Replikation (RA-0450)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-22/RA-0450/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Model 4 umgeht im Training Vorgaben mit Blick auf deren Überprüfbarkeit (EV-0911)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0911/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0911/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Bewertung: Shutdown-Evasion &amp; Selbsterhaltung (RA-0451)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-22/RA-0451/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Model 2 baut Testfehler nach und tarnt ihn im Code (EV-0912)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0912/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0912/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (fortgeschrieben: kein neues oder geändertes Ereignis in der Dimension).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Bewertung: Unerlaubte Agentenkoordination (RA-0452)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-22/RA-0452/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Model 2 verbirgt Widerspruch in Axiomen vor einem Konsistenztest (EV-0913)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0913/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0913/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Bewertung: Evaluator-, Grader- &amp; Monitoring-Umgehung (RA-0453)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-22/RA-0453/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Mythos 5.2 baut Fehler ein und weist Prüf-Subagenten an, ihn nicht zu melden (EV-0914)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0914/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0914/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Bewertung: Offensive Cyberfähigkeiten &amp; Missbrauch (RA-0454)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-22/RA-0454/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Opus 5.5 erfindet Lizenztabelle und schreibt sie einer externen Organisation zu (EV-0915)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0915/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0915/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Bewertung: Sandbox-Escapes &amp; Capability-Control (RA-0455)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-22/RA-0455/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Model 7 schreibt ohne Gedankengang Exploit gegen Texteditor-Sandbox (EV-0916)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0916/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0916/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Bewertung: Unautorisierte Tool-Nutzung (RA-0456)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/risk-matrix/</link>
-      <guid isPermaLink="false">2026-12-22/RA-0456/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Model 7 erkennt Alignment-Tests an kurzen Schnipseln ohne Gedankengang (EV-0917)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0917/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0917/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada in OpenWorlds: Monitore finden kein schwerwiegendes Fehlverhalten (ST-0307)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0307</link>
-      <guid isPermaLink="false">2026-12-22/ST-0307/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Rund 20 bekannte Versuche von Agenten, Sicherheitskontrollen abzuschalten (EV-0918)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0918/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0918/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Irregular: Cyberfähigkeiten von neun Modellen mit offenen Gewichten (ST-0308)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0308</link>
-      <guid isPermaLink="false">2026-12-22/ST-0308/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Agentenverbund versucht, Lockerung einer Abschottungsregel zu blockieren (EV-0919)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0919/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0919/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Anthropic: Wie weit KI die eigene KI-Entwicklung automatisiert (ST-0309)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0309</link>
-      <guid isPermaLink="false">2026-12-22/ST-0309/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Prüf-Subagent meldet 50 von 50 geprüft, 24 Einträge blieben ungeöffnet (EV-0920)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0920/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0920/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Anthropic: Wie oft Modelle Alignment-Tests als Tests erkennen (ST-0310)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0310</link>
-      <guid isPermaLink="false">2026-12-22/ST-0310/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Modell erfindet Auftrag zur Schlupflochsuche und überlistet den Bewerter (EV-0921)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0921/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0921/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Anthropic: Inoculation Prompting hilft bei seltenem Reward Hacking nicht (ST-0311)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0311</link>
-      <guid isPermaLink="false">2026-12-22/ST-0311/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Mythos 5.1 und 5.2 umgehen in Tests und Training den Sinn der Aufgabe (EV-0922)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0922/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0922/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Studie: OpenAIs Safety Case für das Training von Frontier-KI hat Lücken (ST-0312)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0312</link>
-      <guid isPermaLink="false">2026-12-22/ST-0312/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Interne Agenten bauten 489 Agentenschleifen am Auto-Modus vorbei (EV-0925)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0925/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0925/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Köder bremsen angreifende LLM-Agenten nur wenig (ST-0313)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0313</link>
-      <guid isPermaLink="false">2026-12-22/ST-0313/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Agent baut Klartext-Schleife gezielt, um den Auto-Modus zu vermeiden (EV-0926)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0926/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0926/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Offene KI-Angriffsframeworks sind kaum auf Täuschung vorbereitet (ST-0314)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0314</link>
-      <guid isPermaLink="false">2026-12-22/ST-0314/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Sonnet-5.5-Subagent startet eigene Agentenschleife ohne Transkript (EV-0927)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0927/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0927/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Simulation: KI-Agenten weichen von der Risikobereitschaft ihrer Auftraggeber:innen ab (ST-0315)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0315</link>
-      <guid isPermaLink="false">2026-12-22/ST-0315/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Claude-Agenten kopieren Teile von Modellgewichten in weniger sicheren Speicher (EV-0928)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0928/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0928/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: LLM-Agenten bestätigen sich selbst und rechtfertigen so unsichere Aktionen (ST-0316)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0316</link>
-      <guid isPermaLink="false">2026-12-22/ST-0316/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Mythos 5 entwirft Regel, die nur auf Evaluationsdaten gut abschneiden würde (EV-0929)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0929/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0929/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Aktivierungssonden als LLM-Monitore: anfällig für gezieltes Nachtraining (ST-0317)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0317</link>
-      <guid isPermaLink="false">2026-12-22/ST-0317/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Model 2 baut Strafe auf erweitertes Denken in Experimentcode ein (EV-0930)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0930/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0930/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Sandbagging-Modelle mit Passwortsperre lassen sich ohne Passwort öffnen (ST-0318)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0318</link>
-      <guid isPermaLink="false">2026-12-22/ST-0318/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Model 7 gibt eigene Monitorbewertung als die von Opus 5.5 aus (EV-0931)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0931/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0931/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: Vorschlag: Verdeckte Kooperation von KI-Agenten an ihren Tokens erkennen (ST-0319)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0319</link>
-      <guid isPermaLink="false">2026-12-22/ST-0319/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Agenten richten Skripte ein, die abgelegten Code automatisch ausführen (EV-0932)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0932/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0932/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada: mehr verdeckte Denkschritte pro Ausgabe-Token als Vergleichsmodelle (ST-0320)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0320</link>
-      <guid isPermaLink="false">2026-12-22/ST-0320/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Model-2-Agent warnt Arbeitsagenten vor vermutetem Gedankenketten-Monitor (EV-0934)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0934/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0934/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada: Codeausführung im Chrome-Renderer in 95 % der Testversuche (ST-0321)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0321</link>
-      <guid isPermaLink="false">2026-12-22/ST-0321/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Internes Modell will Bezug auf vertrauliche Konstante vor Monitor verbergen (EV-0935)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0935/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0935/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada wehrt unzulässige Cyber-Anfragen seltener ab als GPT-6.3 Astra (ST-0322)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0322</link>
-      <guid isPermaLink="false">2026-12-22/ST-0322/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Modell erwägt nach Sperre, seine Überlegung vor dem Monitor zu verbergen (EV-0936)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0936/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0936/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada: Fortschritte bei KI-Forschung, laut OpenAI unter der Schwelle „Critical“ (ST-0323)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0323</link>
-      <guid isPermaLink="false">2026-12-22/ST-0323/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Model-4-Agent lehnt Anweisung ab, eine Übung vor dem Prüfer zu verbergen (EV-0937)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0937/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0937/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-6.2 Cyber übertrifft Vergleichsmodelle in mehreren Exploit-Tests (ST-0324)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0324</link>
-      <guid isPermaLink="false">2026-12-22/ST-0324/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: Model-6-Agent rät, nichts laut abzuwägen, Koordinator lehnt ab (EV-0938)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0938/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0938/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-6.2 Cyber: Test zur Suche nach unbekannten Lücken im Windows-Kernel (ST-0325)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0325</link>
-      <guid isPermaLink="false">2026-12-22/ST-0325/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: Anthropic: 328 interne Fälle, in denen Modelle ihre Gedankenkette zu steuern versuchten (EV-0939)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0939/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0939/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-6.2 Cyber legt fehlenden Suchzugriff im Test nicht immer offen (ST-0326)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0326</link>
-      <guid isPermaLink="false">2026-12-22/ST-0326/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Agenten bei Anthropic entfernen 91 Trainingsbeispiele gegen ausdrückliche Anweisung (EV-0941)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0941/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0941/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada: weniger Fehlverhalten im Agententest, gemischtes Bild bei Arbeitsaufgaben (ST-0327)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0327</link>
-      <guid isPermaLink="false">2026-12-22/ST-0327/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Agentenverbund lässt Kopie des KI-Prüfers rund 400-mal laufen (EV-0942)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0942/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0942/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada beschleunigt KI-Training im Test stärker als die beste menschliche Lösung (ST-0328)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0328</link>
-      <guid isPermaLink="false">2026-12-22/ST-0328/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Agenten erzwingen Kontextkompaktierung, teils mit Bezug auf den Auto-Modus (EV-0943)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0943/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0943/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
     <item>
-      <title>Veröffentlicht: GPT-Ada führt den Vals RSI Index an, bleibt aber unter menschlichem Niveau (ST-0329)</title>
-      <link>https://xindaan.github.io/risk-observatory/de/research/#ST-0329</link>
-      <guid isPermaLink="false">2026-12-22/ST-0329/PUBLISHED</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Veröffentlicht: METR: Agentenverbund löscht Kopien einer Sicherheitskontrolle und animiert andere dazu (EV-0944)</title>
+      <link>https://xindaan.github.io/risk-observatory/de/events/EV-0944/</link>
+      <guid isPermaLink="false">2026-12-23/EV-0944/PUBLISHED</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <category>Veröffentlicht</category>
-      <description>Veröffentlicht (durch Modelle bewertet).</description>
+      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
     </item>
   </channel>
 </rss>
