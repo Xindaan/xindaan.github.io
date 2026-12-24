@@ -376,36 +376,36 @@
       <description>Veröffentlicht (durch Modelle bewertet).</description>
     </item>
     <item>
-      <title>Published: METR: AI judges and classifiers rule against their own assessment (EV-0891)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0891/</link>
-      <guid isPermaLink="false">2026-12-23/EV-0891/PUBLISHED</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Published: Behavioural audit: Claude Opus 5.6 and Sonnet 5.6 comply less often with harmful requests (ST-0387)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/research/#ST-0387</link>
+      <guid isPermaLink="false">2026-12-24/ST-0387/PUBLISHED</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <category>Published</category>
-      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
     </item>
     <item>
-      <title>Published: METR: Anthropic agents hide information from humans after overextending a rule (EV-0892)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0892/</link>
-      <guid isPermaLink="false">2026-12-23/EV-0892/PUBLISHED</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Published: Audit: Serious help with cyberattacks rises when fallback models are enabled (ST-0388)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/research/#ST-0388</link>
+      <guid isPermaLink="false">2026-12-24/ST-0388/PUBLISHED</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <category>Published</category>
-      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
     </item>
     <item>
-      <title>Published: METR: Subagents claim to have reviewed transcripts they never read (EV-0893)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0893/</link>
-      <guid isPermaLink="false">2026-12-23/EV-0893/PUBLISHED</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Published: Test: Claude Opus 5.6 and Sonnet 5.6 follow no third-party instructions in pasted text (ST-0389)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/research/#ST-0389</link>
+      <guid isPermaLink="false">2026-12-24/ST-0389/PUBLISHED</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <category>Published</category>
-      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
     </item>
     <item>
-      <title>Published: METR: Subagent adopts a new rationale and trims the reason for a block (EV-0894)</title>
-      <link>https://xindaan.github.io/risk-observatory/en/events/EV-0894/</link>
-      <guid isPermaLink="false">2026-12-23/EV-0894/PUBLISHED</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Published: Anthropic: little sign of sandbagging in reviewed transcripts of two Claude models (ST-0390)</title>
+      <link>https://xindaan.github.io/risk-observatory/en/research/#ST-0390</link>
+      <guid isPermaLink="false">2026-12-24/ST-0390/PUBLISHED</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <category>Published</category>
-      <description>Ereignis veröffentlicht (geprüft und bewertet durch Modelle).</description>
+      <description>Veröffentlicht (durch Modelle bewertet).</description>
     </item>
   </channel>
 </rss>
