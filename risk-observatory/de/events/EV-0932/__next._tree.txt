@@ -1,7 +1,7 @@
-:HL["/risk-observatory/_next/static/chunks/3e6kpri0fcxmt.css","style"]
+:HL["/risk-observatory/_next/static/chunks/1ylpvi4qirx52.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"id","t":"d","k":"EV-0932","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"events","h":131168,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"de","s":["api","workspace"]},"h":196720,"c":"$Q2"}]]
-0:{"b":"xmUdt0l5UXWpVl3HmpYvJ","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"b300484957413891300546538131520896176740","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
