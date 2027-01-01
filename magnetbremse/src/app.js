@@ -1,10 +1,9 @@
-import { parameters, DT, ENERGY_TOLERANCE, createState, observe, energy, advanceToFinish, freeState, freeArrival } from './model.js';
+import { parameters, DT, ENERGY_TOLERANCE, createState, Recording, observe, energy, advanceToFinish, freeState, freeArrival } from './model.js';
 import { initScene, renderScene, renderRingDetail, initEnergy, renderEnergy, fmt, signed } from './scene.js';
 
 const $ = selector => document.querySelector(selector);
-let p = parameters(), state = createState(p), running = false, completed = false, selected = 0;
-let e0 = energy(state, p).total, observation = observe(state, p);
-let history = [observation], lastSample = 0, accumulator = 0, previousWallTime = null;
+let p = parameters(), state, running = false, completed = false, selected = 0;
+let e0, observation, recording, lastSample = 0, accumulator = 0, previousWallTime = null;
 let maxError = 0, fault = '', reviewIndex = null, pauseLimit = 30;
 const scene = $('#scene'), chart = $('#energy-chart');
 const scrub = document.createElement('input');
@@ -57,7 +56,8 @@ function explain(o) {
 }
 
 function render() {
-  const o = reviewIndex === null ? observation : history[reviewIndex];
+  const history = recording.points;
+  const o = reviewIndex === null ? observation : observe(recording.stateAt(reviewIndex), p);
   const freeTime = freeArrival(p), arrivedFree = o.t >= freeTime;
   $('#time').textContent = fmt(o.t, 3);
   const freeV = freeState(arrivedFree ? freeTime : o.t, p).v;
@@ -91,7 +91,8 @@ function reset(overrides = {}) {
   running = false; completed = false; reviewIndex = null; fault = '';
   p = parameters({ ...p, ...overrides }); state = createState(p);
   observation = observe(state, p); e0 = observation.energy.total;
-  history = [observation]; maxError = 0; lastSample = 0; pauseLimit = 30; accumulator = 0; previousWallTime = null;
+  recording = new Recording(state, observation.energy);
+  maxError = 0; lastSample = 0; pauseLimit = 30; accumulator = 0; previousWallTime = null;
   $('#resistance-value').textContent = p.conducting ? `${fmt(p.resistance * 1000, 3)} mΩ` : 'R → ∞';
   $('#strength-value').textContent = `${fmt(p.moment, 1)} A·m²`;
   $('#gravity-value').textContent = `${fmt(p.gravity)} m/s²`;
@@ -107,9 +108,8 @@ function reset(overrides = {}) {
 
 function resumeReview() {
   if (reviewIndex === null) return;
-  const chosen = history[reviewIndex];
-  state = { t: chosen.t, z: chosen.z, v: chosen.v, currents: chosen.currents.slice(), heat: chosen.heat.slice() };
-  observation = observe(state, p); history = history.slice(0, reviewIndex + 1);
+  state = recording.resume(reviewIndex);
+  observation = observe(state, p);
   lastSample = state.t; reviewIndex = null; completed = state.z >= p.finish;
 }
 
@@ -122,7 +122,7 @@ function advance(duration) {
     maxError = Math.max(maxError, Math.abs(e.total - e0) / Math.max(Math.abs(e0), 1e-9));
     completed = state.z >= p.finish;
     if (state.t - lastSample >= 0.005 - 1e-9 || completed) {
-      history.push(observe(state, p)); lastSample = state.t;
+      recording.add(state, e); lastSample = state.t;
     }
     if (completed) running = false;
     // A stationary g=0 experiment has no event horizon. Bound recording length

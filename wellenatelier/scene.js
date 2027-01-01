@@ -2,6 +2,49 @@ import { WORLD, CORE_RADIUS, TAU, createFieldGrid, fieldPhasor, pressure } from 
 
 const COLORS = { a: '#c88a50', b: '#699faa', sum: '#293f43' };
 
+function gleicheQuelle(a, b) {
+  return a.x === b.x && a.y === b.y && a.enabled === b.enabled
+    && a.phase === b.phase && a.amplitude === b.amplitude;
+}
+
+// Isobaren im Uhrzeigersinn ab der oberen Kante. Auch bei vier Schnitten
+// bleiben die Paare und ihre Richtung (gestrichelte Linien) erhalten.
+export function zeichneIsobaren(ctx, feld, gw, gh, w, h) {
+  const step = 4;
+  const dx = [0, step, step, 0], dy = [0, 0, step, step];
+  const v = [0, 0, 0, 0];
+  for (const threshold of [0.13, -0.13, 0.38, -0.38]) {
+    ctx.strokeStyle = threshold > 0 ? '#f1c08948' : '#a0d2e050';
+    ctx.lineWidth = 0.65;
+    ctx.setLineDash(threshold < 0 ? [2.5, 4] : []);
+    ctx.beginPath();
+    for (let y = 0; y < gh - step; y += step) {
+      for (let x = 0; x < gw - step; x += step) {
+        const oben = y * gw + x, unten = oben + step * gw;
+        v[0] = feld[oben]; v[1] = feld[oben + step];
+        v[2] = feld[unten + step]; v[3] = feld[unten];
+        const seite = v[0] >= threshold;
+        if ((v[1] >= threshold) === seite && (v[2] >= threshold) === seite
+            && (v[3] >= threshold) === seite) continue;
+
+        let anfang = true;
+        for (let e = 0; e < 4; e++) {
+          const next = (e + 1) % 4;
+          if ((v[e] >= threshold) === (v[next] >= threshold)) continue;
+          const t = (threshold - v[e]) / (v[next] - v[e]);
+          const px = (x + dx[e] + (dx[next] - dx[e]) * t) / (gw - 1) * w;
+          const py = (y + dy[e] + (dy[next] - dy[e]) * t) / (gh - 1) * h;
+          if (anfang) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+          anfang = !anfang;
+        }
+      }
+    }
+    ctx.stroke();
+  }
+  ctx.setLineDash([]);
+}
+
 export class FieldScene {
   constructor(canvas, trace) {
     this.canvas = canvas; this.ctx = canvas.getContext('2d', { alpha: false });
@@ -21,9 +64,19 @@ export class FieldScene {
       element.width = Math.round(rect.width * this.dpr); element.height = Math.round(rect.height * this.dpr);
     }
   }
-  update(state) { this.grid = createFieldGrid(state, 420, 280); }
+  update(state) {
+    // Der Hoerpunkt misst das Feld, beeinflusst es aber nicht. Werte kopieren,
+    // da die Regler die Quellen direkt aendern und Presets sie ersetzen.
+    const [a, b] = state.sources;
+    if (this.grid && this.frequenz === state.frequency
+        && gleicheQuelle(this.quelleA, a) && gleicheQuelle(this.quelleB, b)) return;
+    this.grid = createFieldGrid(state, 420, 280);
+    this.frequenz = state.frequency;
+    this.quelleA = { ...a };
+    this.quelleB = { ...b };
+  }
   draw(state, theta, why) {
-    if (!this.grid) this.update(state);
+    this.update(state);
     const { re, im, width: gw, height: gh } = this.grid;
     const co = Math.cos(theta), si = Math.sin(theta); const data = this.pixels.data;
     for (let i = 0; i < re.length; i++) {
@@ -42,29 +95,7 @@ export class FieldScene {
     for (let x = 1; x < WORLD.width; x++) { ctx.moveTo(x / WORLD.width * w, 0); ctx.lineTo(x / WORLD.width * w, h); }
     for (let y = 1; y < WORLD.height; y++) { ctx.moveTo(0, y / WORLD.height * h); ctx.lineTo(w, y / WORLD.height * h); }
     ctx.stroke();
-    // Isobars from the actual sum: positive solid, negative dashed.
-    for (const threshold of [0.13, -0.13, 0.38, -0.38]) {
-      ctx.strokeStyle = threshold > 0 ? '#f1c08948' : '#a0d2e050';
-      ctx.lineWidth = 0.65; ctx.setLineDash(threshold < 0 ? [2.5, 4] : []); ctx.beginPath();
-      const step = 4;
-      for (let y = 0; y < gh - step; y += step) {
-        for (let x = 0; x < gw - step; x += step) {
-          const points = [[x, y], [x + step, y], [x + step, y + step], [x, y + step]];
-          const v = points.map(([px, py]) => this.currentPressure[py * gw + px]);
-          const crossings = [];
-          for (let e = 0; e < 4; e++) {
-            const next = (e + 1) % 4;
-            if ((v[e] >= threshold) !== (v[next] >= threshold)) {
-              const t = (threshold - v[e]) / (v[next] - v[e]);
-              crossings.push([(points[e][0] + (points[next][0] - points[e][0]) * t) / (gw - 1) * w, (points[e][1] + (points[next][1] - points[e][1]) * t) / (gh - 1) * h]);
-            }
-          }
-          for (let i = 0; i + 1 < crossings.length; i += 2) { ctx.moveTo(...crossings[i]); ctx.lineTo(...crossings[i + 1]); }
-        }
-      }
-      ctx.stroke();
-    }
-    ctx.setLineDash([]);
+    zeichneIsobaren(ctx, this.currentPressure, gw, gh, w, h);
     // Sparse signed samples make the sign readable without color perception.
     ctx.font = '11px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     for (let y = 60; y < h - 40; y += 48) {

@@ -105,6 +105,31 @@ export function energy(s, p) {
   return { potential, kinetic, magnetic, heat, total: potential + kinetic + magnetic + heat };
 }
 
+// step() produces fresh vectors. Keep them with the chart values, deriving
+// ring details only for the displayed frame. A resumed run owns its vectors.
+export class Recording {
+  points = [];
+
+  constructor(state, initialEnergy) {
+    this.add(state, initialEnergy);
+  }
+
+  add({ t, z, v, currents, heat }, energy) {
+    this.points.push({ t, z, v, currents, heat, energy });
+  }
+
+  stateAt(index) {
+    const { t, z, v, currents, heat } = this.points[index];
+    return { t, z, v, currents: currents.slice(), heat: heat.slice() };
+  }
+
+  resume(index) {
+    const state = this.stateAt(index);
+    this.points.length = index + 1;
+    return state;
+  }
+}
+
 export function observe(s, p) {
   const rings = Array.from({ length: p.ringCount }, (_, i) => {
     const phi = flux(s.z, i, p), dPhiDz = gradient(s.z, i, p);
