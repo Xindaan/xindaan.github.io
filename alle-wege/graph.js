@@ -322,7 +322,26 @@ export function pathTo(r, node) {
   }
   return path;
 }
-export function analyze(g, s) {
+// Nur fuer den Worker mit unveraenderlichem Netz. postMessage kopiert den
+// Rueckgabewert vor dem naechsten Aufruf. Der gespeicherte Baum bleibt intern.
+export function letzteSuche(suche = shortest) {
+  let alt;
+  return (g, seeds, optionen) => {
+    const keys = Object.keys(optionen);
+    if (alt && alt.g === g &&
+        seeds.length === alt.seeds.length && seeds.every((v, i) => Object.is(v, alt.seeds[i])) &&
+        keys.length === Object.keys(alt.optionen).length &&
+        keys.every(k => Object.hasOwn(alt.optionen, k) && Object.is(optionen[k], alt.optionen[k]))) {
+      return alt.baum;
+    }
+    alt = undefined;
+    const baum = suche(g, seeds, optionen);
+    alt = { g, seeds: seeds.slice(), optionen: { ...optionen }, baum };
+    return baum;
+  };
+}
+
+export function analyze(g, s, hauptsuche = shortest) {
   if (s.mode === "meet") {
     const m = rankMeetings(
       g,
@@ -352,7 +371,7 @@ export function analyze(g, s) {
       : [s.node];
   const metric = ["effect", "reach"].includes(s.mode) ? "time" : s.metric;
   const transport = { sylt: s.sylt, transferWait: s.transferWait, autobahnTempo: s.autobahnTempo };
-  const r = shortest(g, seeds, {
+  const r = hauptsuche(g, seeds, {
     metric,
     ...transport,
     reverse: s.mode === "basins" || s.direction !== "from",

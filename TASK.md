@@ -1,4 +1,4 @@
-# Physikdemos
+# Demos und Atlas
 
 ## Doing
 
@@ -7,6 +7,10 @@
 ## Backlog
 
 ## Done
+
+### T-0003 Regler im Straßenatlas beschleunigen
+
+01.01.2027 · Vier Dateien von Alle Wege übernommen. Der Worker verwendet den letzten Suchbaum bei gleichem Netz und unveränderten Suchparametern bis zu zehn Sekunden nach der letzten Nutzung. Die statischen Dateien sind identisch zum geprüften Quellstand. 78 Tests im öffentlichen Ableger bestanden.
 
 ### T-0001 Druckfeld beim Verschieben des Hörpunkts erhalten
 
