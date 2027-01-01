@@ -1,5 +1,5 @@
 import { buildGraph, analyze, letzteSuche } from "./graph.js?v=20270101-1";
-import { anbindungsRaster, autoMinuten } from "./bahn-auto-core.js?v=20261105-2";
+import { anbindungsRaster, autoMinuten } from "./bahn-auto-core.js?v=20270101-2";
 let graph, raster, suche, ablauf;
 function freigeben() {
   clearTimeout(ablauf);

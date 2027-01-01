@@ -9,7 +9,7 @@ import {
   mitRueckfahrt,
   mitUmfeld,
 } from "./bahn-atlas-core.js?v=20261105-2";
-import { vergleicheBahnAuto, bilanz, TOLERANZ_MIN, versetzteZeiten, bestwertJeHalt, ABFAHRTEN, RASTER_MIN } from "./bahn-auto-core.js?v=20261105-2";
+import { vergleicheBahnAuto, bilanz, TOLERANZ_MIN, versetzteZeiten, bestwertJeHalt, ABFAHRTEN, RASTER_MIN } from "./bahn-auto-core.js?v=20270101-2";
 const farben = [
   "#a9674c",
   "#517a78",

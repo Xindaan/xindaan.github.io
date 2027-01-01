@@ -562,3 +562,71 @@ body[data-theme="night"] {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.heimweg {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.heimweg h3 {
+  font: 28px/1.1 "Libre Caslon Display", serif;
+  margin: 0 0 12px;
+}
+.heimweg p {
+  margin: 8px 0;
+}
+.heimweg-aktion,
+.heimweg-variante h4 {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+.heimweg-aktion {
+  margin-top: 16px;
+}
+.heimweg button {
+  min-height: 44px;
+  padding: 8px 12px;
+  color: var(--bahngruen);
+  border-color: currentColor;
+  font-weight: 600;
+}
+.heimweg input {
+  padding: 6px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.heimweg-variante {
+  padding: 14px;
+  margin: 12px 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.heimweg-variante h4 {
+  margin: 0;
+}
+.heimweg-variante h4 strong {
+  font-size: 17px;
+  color: var(--bahngruen);
+}
+.heimweg-variante summary {
+  padding: 7px 0;
+  cursor: pointer;
+}
+.heimweg p.heimweg-meldung:not(:empty) {
+  margin-top: 18px;
+  font-weight: 600;
+}
+.heimweg-knapp {
+  font-weight: 600;
+  color: var(--accent);
+}

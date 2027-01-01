@@ -1,9 +1,11 @@
+import { heimwegBeleg, heimwegSichern } from "./bahn-heimweg-beleg.js";
+import { heimkehrfrist, pruefeHeimwege } from "./bahn-heimweg.js?v=2";
 import { STANDARDORTE } from "./standardorte.js";
 import { leseZustand, vergleichLink, bahnZuStrasse } from "./vergleich.js?v=20261104-1";
 let strassenStand = {}, vergleichInfo = {};
 import { atlasURL, verdichteAtlas, umfeldIndex } from "./bahn-atlas-core.js?v=20261105-2";
-import { versetzteZeiten } from "./bahn-auto-core.js?v=20261105-2";
-import { atlasBerechnen, atlasAnzeigen } from "./bahn-atlas-ui.js?v=20261105-3";
+import { versetzteZeiten } from "./bahn-auto-core.js?v=20270101-2";
+import { atlasBerechnen, atlasAnzeigen } from "./bahn-atlas-ui.js?v=20270101-2";
 import { ortsnamen, ergaenzeOrt } from "./ortslisten.js";
 import {
   API,
@@ -288,15 +290,7 @@ async function ladeUmfeld() {
   return umfeld;
 }
 function rueckOptionen(zeit) {
-  let frist = abfahrtISO($("datum").value, $("rueck-uhrzeit").value);
-  // Uhrzeit vor der Abfahrt: Rueckkehr am Folgetag.
-  if (Date.parse(frist) <= Date.parse(zeit)) {
-    const d = new Date(`${$("datum").value}T12:00:00Z`);
-    d.setUTCDate(d.getUTCDate() + 1);
-    frist = abfahrtISO(d.toISOString().slice(0, 10), $("rueck-uhrzeit").value);
-  }
-  if (Date.parse(frist) - Date.parse(zeit) > 1440 * 60000)
-    throw new Error("Die Rückkehr darf höchstens 24 Stunden nach der Abfahrt liegen.");
+  const frist = heimkehrfrist(zeit, $("rueck-uhrzeit").value);
   return { rueckFrist: frist, aufenthalt: Number($("aufenthalt").value) };
 }
 function liste(id, min, max) {
@@ -506,7 +500,7 @@ function strassenWorker() {
           ).text()
         : new TextDecoder().decode(bytes),
     );
-    const w = new Worker("worker.js?v=20261105-3", { type: "module" });
+    const w = new Worker("worker.js?v=20270101-2", { type: "module" });
     await new Promise((ok, fail) => {
       w.onmessage = ({ data: m }) =>
         m.type === "ready" ? ok() : fail(new Error(m.message));
@@ -637,6 +631,7 @@ async function atlasDetails(s, r) {
     vergleich: r.typ === "finden",
     nurRegional: r.typ === "effekt" ? false : r.opt.nurRegional,
   };
+  $("bahn-detailbereich").hidden = true;
   try {
     pruefeBudget(
       paare
@@ -648,12 +643,14 @@ async function atlasDetails(s, r) {
     $("suchen").disabled = true;
     $("abbrechen").hidden = false;
     $("bahn-ergebnis").setAttribute("aria-busy", "true");
-    $("bahn-detailbereich").hidden = true;
-    const reisen = [];
+    const reisen = [], hin = [];
     for (const [a, b] of paare) {
       status(`Prüfe aktuell: ${a.name} → ${b.name} …`);
       const rs = await reise(a, b, opt, controller.signal);
       if (id !== folge) return;
+      hin.push(Array.isArray(rs)
+        ? { liste: rs, zeit: cache.get(planURL(a, b, opt))?.zeit }
+        : { liste: [], zeit: null });
       reisen.push(
         Array.isArray(rs)
           ? rs
@@ -675,6 +672,7 @@ async function atlasDetails(s, r) {
             `<details class="vergleich-person" ${reisen.length === 1 ? "open" : ""}><summary>${esc(paare[i][0].name)} → ${esc(paare[i][1].name)} · ${reise ? `${uhr(reise.startTime)}–${uhr(reise.endTime)} · ${umstiegsText(reise.transfers)}` : "Keine gültige Verbindung"}</summary>${reise ? details(reise, ...paare[i]) : "<p>Derzeit keine passende Verbindung gefunden. Das Fahrplanergebnis ist nicht als aktuelle Zusage nutzbar.</p>"}</details>`,
         )
         .join("");
+    heimwegAnzeige(halt, r, reisen, hin);
     karteReisen = reisen;
     zeichneKarte();
     r.zeigeStrecken?.(reisen, s.id, r.typ === "gebiete" ? s.gebiet : null);
@@ -695,6 +693,115 @@ async function atlasDetails(s, r) {
       $("bahn-ergebnis").setAttribute("aria-busy", "false");
     }
   }
+}
+function heimwegAnzeige(halt, r, reisen, hin) {
+  if (r.typ !== "finden" && !(r.typ === "reichweite" && !r.opt.arriveBy)) return;
+  if (reisen.every((f) => f?.identisch)) return;
+  const container = document.createElement("section");
+  container.className = "heimweg";
+  $("bahn-detail").append(container);
+  const anzahl = reisen.filter((f) => !f?.identisch).length;
+  const fest = r.rueck?.frist;
+  const uhrtext = (t) => uhr(t) + tageswechsel(t, r.opt.zeit);
+  const titel = r.typ === "finden" ? "Gemeinsame Zeit" : "Zeit am Ziel";
+  const kosten = (n) => `Bis zu ${n} ${n === 1 ? "Anfrage" : "Anfragen"} aus dem Tageskontingent.`;
+  container.innerHTML = `<h3>${titel} in ${esc(halt.name)}</h3>`;
+  if (reisen.some((f) => !f)) {
+    container.insertAdjacentHTML("beforeend", "<p>Für den Vergleich fehlt mindestens eine Anreise in der Auskunft. Der Vorschlag bleibt in der Karte sichtbar.</p>");
+    return;
+  }
+  container.insertAdjacentHTML("beforeend", `
+    <p>Wie viel Zeit bleibt mit 30 oder 45 Minuten Reserve vor der Heimkehr?</p>
+    <div class="heimweg-aktion">
+      ${fest ? `<b>Zurück bis ${uhrtext(fest)} Uhr</b>`
+        : '<label>Zurück bis <input type="time" value="20:00" required></label>'}
+      <button type="button">Rückfahrten vergleichen</button>
+    </div>
+    <p class="hint">${kosten(anzahl)}${fest ? "" : " Liegt die Frist auf oder vor der Abfahrtszeit, gilt der Folgetag."}</p>
+    <p class="heimweg-meldung" role="status"></p>
+    <div class="heimweg-auswahl"></div>`);
+  const feld = container.querySelector("input");
+  const knopf = container.querySelector("button");
+  const meldung = container.querySelector(".heimweg-meldung");
+  const liste = container.querySelector(".heimweg-auswahl");
+  if (feld) feld.oninput = () => {
+    meldung.textContent = "";
+    liste.replaceChildren();
+  };
+
+  function zeige(stand, frist, vertieft) {
+    const [kurz, lang] = stand.varianten;
+    const voll = kurz.ab !== undefined && lang.ab !== undefined;
+    const verlust = kurz.zusammen - lang.zusammen;
+    const text = !voll ? "Im Ausschnitt fehlt mindestens eine passende Rückfahrt."
+      : verlust > 0 ? `Mit 45 Min. Reserve bleiben ${minuten(verlust * 60000)} weniger ${r.typ === "finden" ? "gemeinsame Zeit" : "am Ziel"}.`
+      : "Beide Reserven lassen gleich viel Zeit am Ziel.";
+    meldung.textContent = text;
+    liste.innerHTML = `<p class="hint">Letzte Ankunft ${uhrtext(kurz.ankunft)} Uhr · Heimkehr bis ${uhrtext(frist)} Uhr</p>`
+      + stand.varianten.map((v) => {
+        const daten = v.fahrten.map((f, i) => {
+          const ort = esc(r.personen[i].name);
+          if (!f) return `<p>${ort} · ${reisen[i].identisch ? "bereits am Ziel" : "keine passende Fahrt im Ausschnitt"}</p>`;
+          return `<details><summary>${ort} · ${uhrtext(f.startTime)}–${uhrtext(f.endTime)} · ${umstiegsText(f.transfers)}</summary>${etappen(f)}</details>`;
+        }).join("");
+        const zeit = v.ab === undefined ? "offen" : minuten(v.zusammen * 60000);
+        const info = v.ab === undefined ? "" : `<p>Aufbruch ${uhrtext(v.ab)} Uhr · ${v.reserve} Min. Reserve bei Heimkehr</p>`;
+        const grenze = !r.opt.aufenthalt || v.ab === undefined ? ""
+          : v.rest < 0 ? `<p class="heimweg-knapp">Zum Mindestaufenthalt fehlen ${-v.rest} Min.</p>`
+          : `<p>${minuten(v.rest * 60000)} über dem Mindestaufenthalt.</p>`;
+        return `<div class="heimweg-variante"><h4><span>${v.puffer} Min. Reserve</span><strong>${zeit}</strong></h4>${info}${grenze}${daten}</div>`;
+      }).join("");
+    if (!vertieft && lang.fehlt.length && Date.parse(frist) - lang.ankunft >= 45 * 60000) {
+      const mehr = document.createElement("button");
+      mehr.type = "button";
+      mehr.textContent = "45 Minuten gezielt prüfen";
+      mehr.onclick = () => laden(stand);
+      liste.append(mehr);
+      liste.insertAdjacentHTML("beforeend", `<p class="hint">${kosten(lang.fehlt.length)}</p>`);
+    }
+    liste.insertAdjacentHTML("beforeend", '<p class="hint">Ausschnitt der Auskunft, bis zu 10 Minuten zwischengespeichert. Frühere Züge können fehlen. Die Reserve misst den Abstand zur Heimkehrfrist. Eine Pünktlichkeitsprognose liegt nicht vor. Plane Wege vom und zum Halt innerhalb der angezeigten Zeit ein.</p>');
+    const erfasst = Date.now();
+    const kennung = crypto.getRandomValues(new Uint32Array(4)).join("-");
+    const speichern = document.createElement("button");
+    speichern.type = "button";
+    speichern.textContent = "Vergleich als JSON sichern";
+    speichern.onclick = () => heimwegSichern(heimwegBeleg({
+      stand, hin, reisen, opt: r.opt, frist, erfasst, kennung,
+    }));
+    liste.append(speichern);
+    liste.insertAdjacentHTML("beforeend", '<p class="hint">Nur auf diesem Gerät. Zeiten und Alternativen ohne Namen und Ortsangaben. Über die Kennung lässt sich die spätere Reise zuordnen.</p>');
+  }
+
+  async function laden(vorher) {
+    if (laeuft || ergebnis !== r) return;
+    const controller = new AbortController();
+    laeuft = controller;
+    const id = folge;
+    if (!vorher) liste.replaceChildren();
+    const sperre = (aktiv) => {
+      for (const element of container.querySelectorAll("input,button")) element.disabled = aktiv;
+      $("suchen").disabled = aktiv;
+      $("abbrechen").hidden = !aktiv;
+      $("bahn-ergebnis").setAttribute("aria-busy", String(aktiv));
+    };
+    sperre(true);
+    meldung.textContent = "Rückfahrten werden geprüft …";
+    try {
+      const frist = fest || heimkehrfrist(r.opt.zeit, feld.value);
+      const stand = await pruefeHeimwege({ halt, personen: r.personen, reisen, opt: r.opt,
+        frist, vorher, pruefeBudget, lade, signal: controller.signal,
+        empfangen: (url) => cache.get(url)?.zeit });
+      if (id === folge) zeige(stand, frist, !!vorher);
+    } catch (e) {
+      if (id === folge) meldung.textContent = `Vergleich nicht abgeschlossen. ${e.message}`;
+    } finally {
+      if (id === folge) {
+        laeuft = null;
+        sperre(false);
+      }
+    }
+  }
+  knopf.onclick = () => laden(null);
 }
 function datumText(iso) {
   return new Intl.DateTimeFormat("de-DE", {
