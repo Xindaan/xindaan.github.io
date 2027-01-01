@@ -8,6 +8,14 @@
 
 ## Done
 
+### T-0004 Orbit bei Stillstand entlasten
+
+01.01.2027 · Tastatur, Regler, Ebenen und Größenänderungen fordern eine neue Zeichnung an. Ohne Eingabe vor dem Start und nach Pause entfielen alle 45 Zeichnungen in 45 Browserzyklen. Bei Wiedergabe blieben 45 erhalten. Der Diagnosemodus läuft weiter.
+
+### T-0005 Planetensuche und Lichtkurve beschleunigen
+
+01.01.2027 · Ein gemeinsamer Rechenpuffer pro Suche und ein geometrisch begrenztes Transitfenster sparen Arbeit. Die vollständigen Ergebnisse von acht Suchfällen einschließlich unregelmäßiger Messungen, schwacher Signale und Randfälle blieben gleich. Am Zeitzeiger wird nur der überdeckte Streifen gesichert. Gegenprobe mit 64 Canvas-Bildern über beide Demos in zwei Größen. 36 Tests des Planetenjägers und elf von Orbit bestanden, dazu neun im Seitenprojekt.
+
 ### T-0003 Regler im Straßenatlas beschleunigen
 
 01.01.2027 · Vier Dateien von Alle Wege übernommen. Der Worker verwendet den letzten Suchbaum bei gleichem Netz und unveränderten Suchparametern bis zu zehn Sekunden nach der letzten Nutzung. Die statischen Dateien sind identisch zum geprüften Quellstand. 78 Tests im öffentlichen Ableger bestanden.

@@ -2,14 +2,14 @@ import { fluxAt, semimajor, contactDuration, mod } from './lib/model.js';
 import { generateMeasurements } from './lib/measurements.js';
 import { copyMeasurements } from './lib/data.js';
 import { drawScene } from './scene.js';
-import { drawTimeSeries, format } from './plots.js';
+import { drawTimeSeries, movingCursor, format } from './plots.js';
 import { mountLifeView } from './life-view.js';
 import { mountObservatoryView } from './observatory-view.js';
 
 const $ = id => document.getElementById(id);
 const defaults = { radius: .12, period: 3.2, inclination: 87, phase: .17, noise: .002, cycles: 4 };
 let params = { ...defaults }, seed = 4271, measurements = [], time = 2.656, playing = false, detective = null;
-let lastFrame = 0, plotFrame = null;
+let lastFrame = 0, plotFrame = null, moveCursor, plotRatio;
 let mode = 'simulation';
 const scene = $('scene'), chart = $('lightcurve');
 const lifeView = mountLifeView($('life-view'));
@@ -18,11 +18,18 @@ const observatoryView = mountObservatoryView($('observatory-view'));
 function redraw() {
   if (mode !== 'simulation') return;
   drawScene(scene, params, time);
-  plotFrame = drawTimeSeries(chart, measurements, { model: t => fluxAt(t, params), cursor: time });
+  const box = chart.getBoundingClientRect();
+  if (!plotFrame || box.width !== plotFrame.w || box.height !== plotFrame.h || plotRatio !== devicePixelRatio) {
+    plotFrame = drawTimeSeries(chart, measurements, { model: t => fluxAt(t, params) });
+    plotRatio = devicePixelRatio;
+    moveCursor = movingCursor(plotFrame);
+  }
+  moveCursor(time);
   $('time').value = String(time); $('time-value').textContent = `${format(time)} d`;
 }
 function updateParameters() {
   measurements = generateMeasurements(params, seed);
+  plotFrame = null;
   time = Math.min(time, measurements.at(-1).time);
   $('time').max = String(measurements.at(-1).time);
   const b = semimajor(params.period) * Math.cos(params.inclination * Math.PI / 180);

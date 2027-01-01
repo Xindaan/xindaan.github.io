@@ -22,24 +22,40 @@ export function foldMeasurements(points, period, epoch = 0) {
 }
 
 // Flux drop for a proposed orbit, not for the generator's orbit.
-export function candidateDrop(time, { period, epoch, radius, impact }) {
-  const angle = TAU * (time - epoch) / period;
-  if (Math.cos(angle) <= 0) return 0;
-  const a = semimajor(period);
-  const distance = Math.hypot(a * Math.sin(angle), impact * Math.cos(angle));
-  return blockedFraction(distance, radius);
+export function candidateDrop(time, params) {
+  return dropAt(time - params.epoch, params, semimajor(params.period));
+}
+
+function dropAt(delta, { period, radius, impact }, a) {
+  const angle = TAU * delta / period;
+  const cos = Math.cos(angle);
+  if (cos <= 0) return 0;
+  return blockedFraction(Math.hypot(a * Math.sin(angle), impact * cos), radius);
 }
 
 export function evaluateCandidate(points, params) {
+  return evaluate(points, params, new Float64Array(points.length));
+}
+
+// A transit requires |a sin(angle)| < 1 + radius on the near side.
+// Keep a generous margin at contact. For very large epochs use the exact
+// formula throughout, avoiding loss of precision in the phase reduction.
+function evaluate(points, params, drops) {
+  const { period, epoch, radius } = params;
+  const a = semimajor(period);
+  const halfWidth = Math.asin(Math.min(1, (1 + radius) / a)) / TAU + 1e-8;
   let baseline = 0;
-  const drops = points.map(p => {
-    const d = candidateDrop(p.time, params);
-    baseline += p.flux + d;
-    return d;
-  });
+  for (let i = 0; i < points.length; i++) {
+    const delta = points[i].time - epoch;
+    const turns = delta / period;
+    const outside = Math.abs(turns) < 1e6 && Math.abs(turns - Math.round(turns)) > halfWidth;
+    const d = outside ? 0 : dropAt(delta, params, a);
+    drops[i] = d;
+    baseline += points[i].flux + d;
+  }
   baseline /= points.length;
   let sse = 0;
-  points.forEach((p, j) => { sse += (p.flux - baseline + drops[j]) ** 2; });
+  for (let i = 0; i < points.length; i++) sse += (points[i].flux - baseline + drops[i]) ** 2;
   return { sse, baseline };
 }
 
@@ -89,11 +105,11 @@ function boxSearch(points, minPeriod, maxPeriod) {
 }
 
 // Bounded Nelder-Mead; baseline is analytically profiled in the objective.
-function minimize(points, initial, bounds, steps, iterations = 260) {
+function minimize(points, drops, initial, bounds, steps, iterations = 260) {
   const unpack = v => ({ period: v[0], epoch: v[1], radius: v[2], impact: v[3] });
   const score = v => {
     if (v.some((x, i) => x < bounds[i][0] || x > bounds[i][1]) || v[3] >= 1 + v[2]) return 1e9;
-    return evaluateCandidate(points, unpack(v)).sse;
+    return evaluate(points, unpack(v), drops).sse;
   };
   let simplex = [initial, ...initial.map((_, i) => initial.map((v, j) => v + (i === j ? steps[i] : 0)))].map(v => ({ v, f: score(v) }));
   for (let k = 0; k < iterations; k++) {
@@ -121,7 +137,7 @@ function minimize(points, initial, bounds, steps, iterations = 260) {
   simplex.sort((a, b) => a.f - b.f);
   const params = unpack(simplex[0].v);
   params.epoch = mod(params.epoch, params.period);
-  return { ...params, ...evaluateCandidate(points, params) };
+  return { ...params, ...evaluate(points, params, drops) };
 }
 
 // Numerical curvature: local, conditional 1-sigma approximation only.
@@ -163,12 +179,13 @@ function* fitSteps(input, options = {}) {
   const { starts, spectrum } = boxSearch(points, minPeriod, maxPeriod);
   const span = points.at(-1).time - points[0].time;
   const solutions = [];
+  const drops = new Float64Array(points.length); // One workspace per independent fit.
   for (const start of starts) {
     const p = start.period;
     const radius = Math.max(0.025, Math.min(0.22, Math.sqrt(start.depth)));
     const bounds = [[minPeriod, maxPeriod], [start.epoch - p * 0.18, start.epoch + p * 0.18], [0.02, 0.24], [0, 1.23]];
     for (const impact of [0.12, 0.6, 0.95]) {
-      const fit = minimize(points, [p, start.epoch, radius, impact], bounds,
+      const fit = minimize(points, drops, [p, start.epoch, radius, impact], bounds,
         [Math.min(0.01, p * p * 0.01 / span), p / 384, 0.012, 0.04]);
       if (solutions.every(s => Math.abs(s.period - fit.period) > p * 0.002 || Math.abs(s.impact - fit.impact) > 0.04)) solutions.push(fit);
       else {

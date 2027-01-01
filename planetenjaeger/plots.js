@@ -61,13 +61,48 @@ export function drawTimeSeries(canvas, points, { model = null, cursor = null } =
   for (const p of points) { ctx.beginPath();ctx.arc(x(p.time), y(p.flux), 1.25, 0, Math.PI * 2);ctx.fill(); }
   ctx.globalAlpha = 1;
   if (model) path(ctx, theoretical, x, y, '#ffc88c');
-  if (cursor !== null) {
-    const xx = x(cursor);ctx.strokeStyle = '#ffc88c88';ctx.lineWidth = 1;ctx.beginPath();ctx.moveTo(xx, top);ctx.lineTo(xx, h - bottom);ctx.stroke();
-    ctx.fillStyle = '#ffc88c';ctx.beginPath();ctx.moveTo(xx - 4, top);ctx.lineTo(xx + 4, top);ctx.lineTo(xx, top + 6);ctx.fill();
-  }
+  if (cursor !== null) cursorAt(f, x(cursor));
   ctx.restore();
   return f;
 }
+function cursorAt({ctx, top, h, bottom}, xx) {
+  ctx.strokeStyle = '#ffc88c88'; ctx.lineWidth = 1;
+  ctx.beginPath(); ctx.moveTo(xx, top); ctx.lineTo(xx, h - bottom); ctx.stroke();
+  ctx.fillStyle = '#ffc88c';
+  ctx.beginPath(); ctx.moveTo(xx - 4, top); ctx.lineTo(xx + 4, top); ctx.lineTo(xx, top + 6); ctx.fill();
+}
+
+// Keep the unchanged plot on screen. Save only the strip underneath the
+// pointer in device pixels, including its antialiased edges.
+export function movingCursor(f) {
+  const { ctx, x, w, h, top, bottom, left, right } = f;
+  const canvas = ctx.canvas;
+  const ratio = ctx.getTransform().a;
+  const strip = document.createElement('canvas');
+  strip.width = Math.ceil(8 * ratio) + 4;
+  strip.height = canvas.height;
+  const copy = strip.getContext('2d');
+  let previous;
+  return time => {
+    const xx = x(time);
+    const start = Math.floor(xx * ratio - strip.width / 2);
+    ctx.save();
+    ctx.resetTransform();
+    if (previous !== undefined) {
+      ctx.clearRect(previous, 0, strip.width, strip.height);
+      ctx.drawImage(strip, previous, 0);
+    }
+    copy.clearRect(0, 0, strip.width, strip.height);
+    copy.drawImage(canvas, start, 0, strip.width, strip.height, 0, 0, strip.width, strip.height);
+    previous = start;
+    ctx.restore();
+    ctx.save();
+    ctx.beginPath(); ctx.rect(left, top, w - left - right, h - top - bottom); ctx.clip();
+    cursorAt(f, xx);
+    ctx.restore();
+  };
+}
+
 export function drawFolded(canvas, points, candidate, { zoom = false, showModel = true, showBins = true } = {}) {
   const folded = foldMeasurements(points, candidate.period, candidate.epoch);
   const range = zoom ? 0.12 : 0.5;

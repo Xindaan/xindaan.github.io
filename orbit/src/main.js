@@ -28,6 +28,7 @@ function paintRange(input) {
   input.style.setProperty('--fill', `${(input.value - input.min) / (input.max - input.min) * 100}%`);
 }
 function update(reason = '') {
+  scheduleDraw();
   const layer = engine.layers[selected];
   $('editor').style.setProperty('--accent', layer.color);
   $('layer-number').textContent = `EBENE 0${selected + 1}`;
@@ -119,6 +120,7 @@ function resize() {
   canvas.height = Math.round(height * dpr);
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   scale = Math.min(width / 650, height / 660);
+  scheduleDraw();
 }
 new ResizeObserver(resize).observe(canvas);
 canvas.addEventListener('click', event => {
@@ -137,7 +139,16 @@ function glow(x, y, size, color, alpha) {
   circle(x, y, size, gradient); ctx.globalAlpha = 1;
 }
 
+// Coalesce simultaneous edits. No animation clock is needed at rest.
+let pending = false;
+function scheduleDraw() {
+  if (pending) return;
+  pending = true;
+  requestAnimationFrame(draw);
+}
+
 function draw() {
+  pending = false;
   const frame = engine.frame();
   blooms.push(...frame.hits);
   blooms = engine.running ? blooms.filter(hit => frame.time - hit.time < 0.65) : [];
@@ -205,8 +216,8 @@ function draw() {
     lastDebug = performance.now();
     $('debug-output').textContent = JSON.stringify(engine.diagnostics(), null, 2);
   }
-  requestAnimationFrame(draw);
+  if (engine.running || !$('diagnostics').hidden) scheduleDraw();
 }
 
 if (new URLSearchParams(location.search).has('debug')) { $('diagnostics').hidden = false; $('diagnostics').open = true; }
-update(); resize(); draw();
+update(); resize();

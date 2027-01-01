@@ -7,8 +7,9 @@ Die Experimente und der Straßenatlas sollen auch bei häufiger Bedienung flüss
 ## Status
 
 - Der Atlas verwendet den letzten Suchbaum bei passenden Reglerwechseln. Beim Ortswechsel wird neu gesucht.
-- Wellenatelier und Magnetbremse laufen weiterhin als statische Seiten unter ihren bisherigen Unterpfaden.
-- Sieben Regressionstests bestehen. Die Browserprüfung deckt Hörpunkt, Ton, Ringauswahl, Zurückspulen und Fortsetzen ab.
+- Orbit zeichnet nach einer Pause erst bei einer Änderung wieder. Die Diagnoseansicht bleibt aktiv.
+- Die Planetensuche vermeidet geometrisch unmögliche Transite. Die Lichtkurve bleibt beim Verschieben des Zeitzeigers erhalten.
+- Neun Regressionstests der Seiten und 47 Tests der beiden Demos bestanden.
 
 ## Grenzen
 
@@ -20,7 +21,7 @@ Keine.
 
 ## Nächster Schritt
 
-Bei T-0003 den Ordner alle-wege mit dist im Quellprojekt vergleichen. Bei Änderungen an T-0001 oder T-0002 mit aktuellem Node.js 22 im Projektverzeichnis prüfen.
+Bei Änderungen an T-0004 oder T-0005 die statischen Dateien mit der lokalen Demo vergleichen und Bewegung, Pause und Größenwechsel im Browser prüfen. Regressionstests mit Node.js 22 im Projektverzeichnis ausführen.
 
 ```sh
 node --test .github/tests/*.test.mjs
@@ -28,6 +29,8 @@ node --test .github/tests/*.test.mjs
 
 ## Letzte Abschlüsse
 
+- T-0005 · Planetensuche und Lichtkurve beschleunigt.
+- T-0004 · Orbit im Leerlauf entlastet.
 - T-0003 · Straßenatlas mit dem geprüften Quellstand abgeglichen.
 - T-0001 · Wellenfeld und Konturen beschleunigt.
 - T-0002 · Ringdetails bei der Anzeige berechnet.
