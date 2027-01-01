@@ -169,11 +169,12 @@ const spectrum = Array.from({ length: 61 }, (_, index) => {
   return { primary: rainbowRadiusDeg(n, 1), secondary: rainbowRadiusDeg(n, 2), rgb: wl2rgb(nm) };
 });
 const red = spectrum.at(-1);
-function angularRadius(x, y, focal, elevation) {
-  // View ray in a level pinhole camera; the antisolar vector has altitude −elevation.
-  const cosine = (focal * Math.cos(elevation) - y * Math.sin(elevation)) /
-    Math.hypot(x, y, focal);
-  return rad(Math.acos(clamp(cosine, -1, 1)));
+// One entry only. Sun height and sky brightness leave the spectrum unchanged.
+let lastProfile;
+function currentProfile() {
+  const key = [rDrop,secondary,supernum,gain,gamma].map(el=>el.value).join('|');
+  if (lastProfile?.key !== key) lastProfile = {key, ...makeProfile()};
+  return lastProfile;
 }
 
 // Controls
@@ -301,46 +302,42 @@ function render(){
   // Antisolar center position depends on sun elevation: below horizon by h degrees
   const elevation = deg(Number(sunElev.value));
   const focal = Hline / Math.tan(deg(60));
-  const {prof, step, maxAngle} = makeProfile();
+  const {prof, step, maxAngle} = currentProfile();
 
-  // Draw ring by look-up in radial profile
-  const img = ctx.getImageData(0,0,W,H);
+  // Only the upper half can contain a rainbow. Mirror the contribution,
+  // never the background: the horizon dashes and preceding frame may differ.
+  const img = ctx.getImageData(0,0,W,Math.floor(Hline)+1);
   const data = img.data;
-  for(let y=0;y<H;y++){
+  const forward = focal * Math.cos(elevation);
+  const vertical = Math.sin(elevation);
+  function add(idx, R, G, B, A) {
+    data[idx] += R;
+    data[idx+1] += G;
+    data[idx+2] += B;
+    data[idx+3] = Math.max(data[idx+3], A);
+  }
+  for(let y=0;y<=Hline;y++){
     const dy = Hline - y;
-    for(let x=0;x<W;x++){
-      const dx = x - W/2;
-      const idx = (y*W + x)*4;
-      // Only add rainbow above horizon (y < Hline), softly fade near the horizon
-      if(y <= Hline){
-        const aDeg = angularRadius(dx, dy, focal, elevation);
-        if(aDeg <= maxAngle){
-          const i = Math.floor(aDeg/step);
-          const t = (aDeg/step) - i;
-          const base = i*3;
-          // Linear interp
-          const r1 = prof[base], g1 = prof[base+1], b1 = prof[base+2];
-          const r2 = prof[base+3]??r1, g2 = prof[base+4]??g1, b2 = prof[base+5]??b1;
-          let r = r1 + t*(r2-r1);
-          let g = g1 + t*(g2-g1);
-          let b = b1 + t*(b2-b1);
-          // Fade with altitude (simple air mass-ish)
-          const alt = (Hline - y) / (Hline); // 0..1
-          const fade = Math.pow(alt, 0.6) * (1.0 - 0.15*+sky.value);
-          r *= fade; g *= fade; b *= fade;
-          // Composite over sky
-          const R = clamp(Math.round(r*255),0,255);
-          const G = clamp(Math.round(g*255),0,255);
-          const B = clamp(Math.round(b*255),0,255);
-          // Alpha based on magnitude to avoid banding
-          const A = clamp(Math.round(255 * Math.min(1, (r+g+b))), 0, 255);
-          // Simple 'additive over' blend
-          data[idx+0] = clamp((data[idx+0] + R), 0, 255);
-          data[idx+1] = clamp((data[idx+1] + G), 0, 255);
-          data[idx+2] = clamp((data[idx+2] + B), 0, 255);
-          data[idx+3] = Math.max(data[idx+3], A);
-        }
-      }
+    const numerator = forward - dy * vertical;
+    const fade = Math.pow(dy/Hline, 0.6) * (1.0 - 0.15*haze);
+    for(let x=0;x<=W/2;x++){
+      const cosine = numerator / Math.hypot(x-W/2, dy, focal);
+      const angle = rad(Math.acos(clamp(cosine, -1, 1)));
+      if (angle > maxAngle) continue;
+      const pos = angle / step;
+      const i = Math.floor(pos);
+      const t = pos - i;
+      const base = i*3;
+      const next = base+3 < prof.length ? base+3 : base;
+      const r = (prof[base] + t*(prof[next]-prof[base])) * fade;
+      const g = (prof[base+1] + t*(prof[next+1]-prof[base+1])) * fade;
+      const b = (prof[base+2] + t*(prof[next+2]-prof[base+2])) * fade;
+      const A = Math.round(255 * Math.min(1, r+g+b));
+      if (!A) continue;
+      const R = Math.round(r*255), G = Math.round(g*255), B = Math.round(b*255);
+      // The centre is W/2, so the partner of column 0 is outside the canvas.
+      add((y*W+x)*4, R, G, B, A);
+      if (x>0 && x<W/2) add((y*W+W-x)*4, R, G, B, A);
     }
   }
   ctx.putImageData(img, 0, 0);
